@@ -2,6 +2,9 @@
 
 DNAKit 内置 Agent 接收自然语言任务，由配置的大模型自动发现工具、查看参数、执行并汇总结果。还可按配置生成新工具、优化说明或兼容修复实现、复用本地结果缓存，以及检索用户指定的知识库资料后回答。通过 Python 调用 `dnakit.tools.run_agent()` 即可使用，无需启动 MCP，也无需安装 `dnakit[agent]` 可选依赖。
 
+!!! tip "使用 Codex、Claude Code 或 Gemini CLI？"
+    这些客户端通过 MCP 和 Skills 使用 DNAKit，它们与 DNAKit 如何配合见 [Agent 工作流程](workflow.md)。本页介绍的 `run_agent()` 在 DNAKit 内部按同样的循环运行，不需要外部客户端。
+
 运行流程如下：每轮由大模型选择一个动作，执行结果反馈到下一轮决策。
 
 ```mermaid

@@ -2,6 +2,9 @@
 
 DNAKit's built-in Agent accepts a natural-language task and uses a configured LLM to discover tools, inspect their parameters, execute them, and summarize the results. Call `dnakit.tools.run_agent()` directly from Python; no MCP server or `dnakit[agent]` extra is required.
 
+!!! tip "Using Codex, Claude Code or Gemini CLI?"
+    These clients use DNAKit through MCP and Skills; see [Agent workflow](workflow.md) for how they work with DNAKit. This page covers `run_agent()`, which runs the same loop inside DNAKit without an external client.
+
 The model selects one of eight actions per round, then uses the observation to decide what to do next. Tool generation and optimization require explicit caller permission; optimization can edit descriptions or perform compatible local source repairs. Optional result caching restores validated work, and RAG retrieves evidence from a caller-selected knowledge directory before the first decision. Caching and RAG are runtime settings, not model actions.
 
 ```mermaid
