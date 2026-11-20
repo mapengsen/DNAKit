@@ -255,8 +255,13 @@ See [CHANGELOG.md](https://github.com/mapengsen/DNAKit/blob/main/CHANGELOG.md) f
 
 The DNAKit project paper has not yet been published. Cite the current version as:
 
-```text
-DNAKit contributors. DNAKit 0.2.0, 2026. https://github.com/mapengsen/DNAKit
+```bibtex
+@misc{dnakit,
+  title={DNAKit: a unified toolkit for efficient DNA analysis},
+  author={Contributors},
+  year={2026},
+  howpublished={\url{https://github.com/mapengsen/DNAKit}}
+}
 ```
 
 This section will be updated with the paper citation after publication. When using specific algorithms, databases, or optional backends, cite their corresponding sources as well.

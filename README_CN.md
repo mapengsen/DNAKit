@@ -242,8 +242,13 @@ conda activate dnakit-dev
 
 DNAKit 的项目论文尚未发表。当前版本可引用为：
 
-```text
-DNAKit contributors. DNAKit 0.2.0, 2026. https://github.com/mapengsen/DNAKit
+```bibtex
+@misc{dnakit,
+  title={DNAKit: a unified toolkit for efficient DNA analysis},
+  author={Contributors},
+  year={2026},
+  howpublished={\url{https://github.com/mapengsen/DNAKit}}
+}
 ```
 
 正式论文发表后，此处将更新为论文引用信息。使用具体算法、数据库或可选后端时，还应引用其对应来源。

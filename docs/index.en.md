@@ -106,8 +106,13 @@ See [Installation](installation.md) for other ways to install, and [MCP](llm_too
 DNAKit does not yet have a published paper or DOI. The current citation information is
 maintained in the repository `README.md` and can be cited as:
 
-```text
-DNAKit contributors. DNAKit 0.2.0, 2026.
+```bibtex
+@misc{dnakit,
+  title={DNAKit: a unified toolkit for efficient DNA analysis},
+  author={Contributors},
+  year={2026},
+  howpublished={\url{https://github.com/mapengsen/DNAKit}}
+}
 ```
 
 Citing DNAKit does not replace citations for the algorithms, parameter sets, backends, and
